@@ -1,0 +1,675 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+ B0B10008B0B10008B0B10008 /* QuickFolder/UI/Components/InlineProUpsell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0B10009B0B10009B0B10009 /* QuickFolder/UI/Components/InlineProUpsell.swift */; };
+ C0DE1111C0DE1111C0DE1111 /* QuickFolder/UI/SmartPinSuggestionsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE1111C0DE1111C0DE1112 /* QuickFolder/UI/SmartPinSuggestionsView.swift */; };
+ C0DE2222C0DE2222C0DE2222 /* QuickFolder/UI/FirstRunChecklistBanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE2222C0DE2222C0DE2223 /* QuickFolder/UI/FirstRunChecklistBanner.swift */; };
+ C0DE3333C0DE3333C0DE3335 /* QuickFolder/UI/CommandPalette/CommandPaletteController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE3333C0DE3333C0DE3333 /* QuickFolder/UI/CommandPalette/CommandPaletteController.swift */; };
+ C0DE3334C0DE3334C0DE3336 /* QuickFolder/UI/CommandPalette/CommandPaletteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE3334C0DE3334C0DE3334 /* QuickFolder/UI/CommandPalette/CommandPaletteView.swift */; };
+ C0DE4444C0DE4444C0DE4444 /* QuickFolder/UI/Licensing/UpgradeModalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE4444C0DE4444C0DE4445 /* QuickFolder/UI/Licensing/UpgradeModalView.swift */; };
+		096F7B9A1D5348E594F4F305 /* FolderWatcher.swift in Sources */ = {isa = PBXBuildFile; fileRef = 84817333C5AA4041A718FF8D /* FolderWatcher.swift */; };
+		0F73BA4CF34D45A1A679D136 /* EntitlementCrypto.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20AAF6ED0BDF469A9517E68B /* EntitlementCrypto.swift */; };
+		1A000001294A0000000000001 /* QuickFolderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000002294A0000000000001 /* QuickFolderApp.swift */; };
+		1A000003294A0000000000001 /* AppWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000004294A0000000000001 /* AppWindow.swift */; };
+		1A000005294A0000000000001 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000006294A0000000000001 /* ContentView.swift */; };
+		1A000007294A0000000000001 /* ItemGridView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000008294A0000000000001 /* ItemGridView.swift */; };
+		1A000009294A0000000000001 /* QuickItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000A294A0000000000001 /* QuickItem.swift */; };
+		1A00000B294A0000000000001 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000C294A0000000000001 /* AppConfig.swift */; };
+		1A00000D294A0000000000001 /* BookmarkStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00000E294A0000000000001 /* BookmarkStore.swift */; };
+		1A00000F294A0000000000001 /* Persistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000010294A0000000000001 /* Persistence.swift */; };
+		1A000011294A0000000000001 /* QuickLookService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000012294A0000000000001 /* QuickLookService.swift */; };
+		1A000013294A0000000000001 /* EdgeSnapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000014294A0000000000001 /* EdgeSnapper.swift */; };
+		1A000015294A0000000000001 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000016294A0000000000001 /* Theme.swift */; };
+		1A000017294A0000000000001 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000018294A0000000000001 /* OnboardingView.swift */; };
+		1A000019294A0000000000001 /* PreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A00001A294A0000000000001 /* PreferencesView.swift */; };
+		1A00001B294A0000000000001 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1A00001C294A0000000000001 /* Assets.xcassets */; };
+		1A00001F294A0000000000001 /* LicenseManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000020294A0000000000001 /* LicenseManager.swift */; };
+		1A000021294A0000000000001 /* LemonSqueezyService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000022294A0000000000001 /* LemonSqueezyService.swift */; };
+		1A000023294A0000000000001 /* LicenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000024294A0000000000001 /* LicenseView.swift */; };
+		1A000025294A0000000000001 /* UpdateManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A000026294A0000000000001 /* UpdateManager.swift */; };
+		1A10000494A0000000000001 /* AppLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A10000294A0000000000001 /* AppLog.swift */; };
+		1A10000794A0000000000001 /* SecurityScope.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A10000694A0000000000001 /* SecurityScope.swift */; };
+		1A1AE4D346224E55AB1A2F8D /* StatusBarManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C0FA957C7E3414F8499F23F /* StatusBarManager.swift */; };
+		1A200003294A0000000000001 /* Group.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A200000294A0000000000001 /* Group.swift */; };
+		1A200004294A0000000000001 /* WatchedFolder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A200001294A0000000000001 /* WatchedFolder.swift */; };
+		1A200005294A0000000000001 /* AutoRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A200002294A0000000000001 /* AutoRule.swift */; };
+		1C43AD437D2E450D89B7B3CE /* BookmarkHealthMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8D823ABB4E741F4A72F789C /* BookmarkHealthMonitor.swift */; };
+		4410A96972A74CD3B2A3C6FE /* AccessibilityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 96FFBAF643664F5CA13A3646 /* AccessibilityService.swift */; };
+		49B1A6350D86450CB1B8C97E /* RulesEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC88F6EF278A49858C33A453 /* RulesEngine.swift */; };
+		506E3A5B32144BA9B5B11B5B /* ConfigurationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00E022465E3842B291D690A9 /* ConfigurationManager.swift */; };
+		60CC401FAC714DD78410EAEC /* LaunchAtLoginService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B46511C4285455E93EA8365 /* LaunchAtLoginService.swift */; };
+		682023EE7314426BAD45BEC6 /* DownloadsProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F5673BF3FB6442ABF3BD67E /* DownloadsProvider.swift */; };
+		73218F5EB94B463983A4827D /* QuickFolder/UI/WatchPreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49C6073EB85B4C97A1E26ED4 /* QuickFolder/UI/WatchPreferencesView.swift */; };
+		89E5D7E4B23445CCAF5164A8 /* QuickFolder/UI/GroupSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFF3B57A15D04FFB9E7E821A /* QuickFolder/UI/GroupSelectorView.swift */; };
+		8A0F69D3D6FB43DBA277A5FB /* StartSectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13DFE06A39A64DB3A616BEF0 /* StartSectionView.swift */; };
+		94BE008D346D4A6E95FB0540 /* ThumbnailCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1792B5F45F664D17A9F4D94B /* ThumbnailCache.swift */; };
+		9772C747257044CBA9C67654 /* PinsConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FF96F1DF67C4B189AABDE1E /* PinsConfig.swift */; };
+		A6754676507241A1B9AFB6B7 /* HotkeyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7ACE569F68D141BA8EB53169 /* HotkeyManager.swift */; };
+		A794D7DB5EAD4AB0B0F50FEC /* FolderCustomizationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 448CF08A213B4CD494073129 /* FolderCustomizationService.swift */; };
+		B0B10001B0B10001B0B10001 /* QuickFolder/Services/ConfigExport.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE0001C0DE0001C0DE0001 /* QuickFolder/Services/ConfigExport.swift */; };
+		B0B10002B0B10002B0B10002 /* QuickFolder/Services/BookmarkRebinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE0002C0DE0002C0DE0002 /* QuickFolder/Services/BookmarkRebinder.swift */; };
+		B0B10003B0B10003B0B10003 /* QuickFolder/UI/Toast/InfoHUD.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE0003C0DE0003C0DE0003 /* QuickFolder/UI/Toast/InfoHUD.swift */; };
+		B0B10004B0B10004B0B10004 /* QuickFolder/Services/SyncLite.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE0004C0DE0004C0DE0004 /* QuickFolder/Services/SyncLite.swift */; };
+		B0B10005B0B10005B0B10005 /* QuickFolder/Services/FeatureFlags.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE0005C0DE0005C0DE0005 /* QuickFolder/Services/FeatureFlags.swift */; };
+		B0B10006B0B10006B0B10006 /* QuickFolder/Services/SyncLiteToaster.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE0006C0DE0006C0DE0006 /* QuickFolder/Services/SyncLiteToaster.swift */; };
+		B0B10007B0B10007B0B10007 /* QuickFolder/UI/Preferences/SyncLiteStatusView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0DE0007C0DE0007C0DE0007 /* QuickFolder/UI/Preferences/SyncLiteStatusView.swift */; };
+		B26172B3B41B449CB0917467 /* FileMoveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = E04255141AAD4A6FB75932DB /* FileMoveService.swift */; };
+		B33D6F28F4B849A9AFF16604 /* CrashReportingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 966CCC65CB4A4D52A1D3A062 /* CrashReportingService.swift */; };
+		B3844CD7B3A84EDFB5F0DA73 /* FileChangeMonitor.swift in Sources */ = {isa = PBXBuildFile; fileRef = 089FFA8D71114CA5939BFDDD /* FileChangeMonitor.swift */; };
+		D3728B083B3643F3B1EE4737 /* SPKIHash.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6FB846ACCDC349F8B5C34B23 /* SPKIHash.swift */; };
+		D5045AD0A295408E945983D2 /* WatchFoldersManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = E39EAE88167643B2900C6216 /* WatchFoldersManager.swift */; };
+		E55F1DD391C846B389418C26 /* QuickFolder/UI/RulesPreferencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EBA93150E22447DD98EAFBBB /* QuickFolder/UI/RulesPreferencesView.swift */; };
+		E75C84308C794910BCEB2BD3 /* PinningDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9146AB480E264972BE0CA63C /* PinningDelegate.swift */; };
+		F7865F50FE424120BC4CA272 /* KeychainKeyStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57D0D32C50BB45D0B085779F /* KeychainKeyStore.swift */; };
+		B0Z10001B0Z10001B0Z10001 /* QuickFolder/UI/Rebind/ReviewMatchesSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0Z10002B0Z10002B0Z10002 /* QuickFolder/UI/Rebind/ReviewMatchesSheet.swift */; };
+		B0Z10003B0Z10003B0Z10003 /* QuickFolder/UI/Rebind/ReviewSheetPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0Z10004B0Z10004B0Z10004 /* QuickFolder/UI/Rebind/ReviewSheetPresenter.swift */; };
+		B0Z10005B0Z10005B0Z10005 /* QuickFolder/Services/ZSRP/ZSRPLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0Z10006B0Z10006B0Z10006 /* QuickFolder/Services/ZSRP/ZSRPLogger.swift */; };
+		B0Z10001B0Z10001B0Z10001 /* QuickFolder/UI/Rebind/ReviewMatchesSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0Z10002B0Z10002B0Z10002 /* QuickFolder/UI/Rebind/ReviewMatchesSheet.swift */; };
+		B0Z10003B0Z10003B0Z10003 /* QuickFolder/UI/Rebind/ReviewSheetPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0Z10004B0Z10004B0Z10004 /* QuickFolder/UI/Rebind/ReviewSheetPresenter.swift */; };
+		B0Z10005B0Z10005B0Z10005 /* QuickFolder/Services/ZSRP/ZSRPLogger.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0Z10006B0Z10006B0Z10006 /* QuickFolder/Services/ZSRP/ZSRPLogger.swift */; };
+		B0Z10007B0Z10007B0Z10007 /* QuickFolder/Services/PinHealthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0Z10008B0Z10008B0Z10008 /* QuickFolder/Services/PinHealthService.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+ B0B10009B0B10009B0B10009 /* QuickFolder/UI/Components/InlineProUpsell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/UI/Components/InlineProUpsell.swift; sourceTree = SOURCE_ROOT; };
+ C0DE1111C0DE1111C0DE1112 /* QuickFolder/UI/SmartPinSuggestionsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/UI/SmartPinSuggestionsView.swift; sourceTree = SOURCE_ROOT; };
+ C0DE2222C0DE2222C0DE2223 /* QuickFolder/UI/FirstRunChecklistBanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/UI/FirstRunChecklistBanner.swift; sourceTree = SOURCE_ROOT; };
+ C0DE3333C0DE3333C0DE3333 /* QuickFolder/UI/CommandPalette/CommandPaletteController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/UI/CommandPalette/CommandPaletteController.swift; sourceTree = SOURCE_ROOT; };
+ C0DE3334C0DE3334C0DE3334 /* QuickFolder/UI/CommandPalette/CommandPaletteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/UI/CommandPalette/CommandPaletteView.swift; sourceTree = SOURCE_ROOT; };
+ C0DE4444C0DE4444C0DE4445 /* QuickFolder/UI/Licensing/UpgradeModalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/UI/Licensing/UpgradeModalView.swift; sourceTree = SOURCE_ROOT; };
+		00E022465E3842B291D690A9 /* ConfigurationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConfigurationManager.swift; sourceTree = "<group>"; };
+		089FFA8D71114CA5939BFDDD /* FileChangeMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileChangeMonitor.swift; sourceTree = "<group>"; };
+		13DFE06A39A64DB3A616BEF0 /* StartSectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StartSectionView.swift; sourceTree = "<group>"; };
+		1792B5F45F664D17A9F4D94B /* ThumbnailCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThumbnailCache.swift; sourceTree = "<group>"; };
+		1A000001294A0000000000000 /* QuickFolder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = QuickFolder.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A000002294A0000000000001 /* QuickFolderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolderApp.swift; sourceTree = "<group>"; };
+		1A000004294A0000000000001 /* AppWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppWindow.swift; sourceTree = "<group>"; };
+		1A000006294A0000000000001 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		1A000008294A0000000000001 /* ItemGridView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ItemGridView.swift; sourceTree = "<group>"; };
+		1A00000A294A0000000000001 /* QuickItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickItem.swift; sourceTree = "<group>"; };
+		1A00000C294A0000000000001 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppConfig.swift; sourceTree = "<group>"; };
+		1A00000E294A0000000000001 /* BookmarkStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarkStore.swift; sourceTree = "<group>"; };
+		1A000010294A0000000000001 /* Persistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persistence.swift; sourceTree = "<group>"; };
+		1A000012294A0000000000001 /* QuickLookService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickLookService.swift; sourceTree = "<group>"; };
+		1A000014294A0000000000001 /* EdgeSnapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EdgeSnapper.swift; sourceTree = "<group>"; };
+		1A000016294A0000000000001 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		1A000018294A0000000000001 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		1A00001A294A0000000000001 /* PreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreferencesView.swift; sourceTree = "<group>"; };
+		1A00001C294A0000000000001 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1A00001D294A0000000000001 /* QuickFolder.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = QuickFolder.entitlements; sourceTree = "<group>"; };
+		1A00001E294A0000000000001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		1A000020294A0000000000001 /* LicenseManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicenseManager.swift; sourceTree = "<group>"; };
+		1A000022294A0000000000001 /* LemonSqueezyService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LemonSqueezyService.swift; sourceTree = "<group>"; };
+		1A000024294A0000000000001 /* LicenseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LicenseView.swift; sourceTree = "<group>"; };
+		1A000026294A0000000000001 /* UpdateManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UpdateManager.swift; sourceTree = "<group>"; };
+		1A10000294A0000000000001 /* AppLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppLog.swift; sourceTree = "<group>"; };
+		1A10000694A0000000000001 /* SecurityScope.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SecurityScope.swift; sourceTree = "<group>"; };
+		1A200000294A0000000000001 /* Group.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Group.swift; sourceTree = "<group>"; };
+		1A200001294A0000000000001 /* WatchedFolder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchedFolder.swift; sourceTree = "<group>"; };
+		1A200002294A0000000000001 /* AutoRule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AutoRule.swift; sourceTree = "<group>"; };
+		1FF96F1DF67C4B189AABDE1E /* PinsConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinsConfig.swift; sourceTree = "<group>"; };
+		20AAF6ED0BDF469A9517E68B /* EntitlementCrypto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EntitlementCrypto.swift; sourceTree = "<group>"; };
+		448CF08A213B4CD494073129 /* FolderCustomizationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderCustomizationService.swift; sourceTree = "<group>"; };
+		49C6073EB85B4C97A1E26ED4 /* QuickFolder/UI/WatchPreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/UI/WatchPreferencesView.swift; sourceTree = "<group>"; };
+		57D0D32C50BB45D0B085779F /* KeychainKeyStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeychainKeyStore.swift; sourceTree = "<group>"; };
+		5F5673BF3FB6442ABF3BD67E /* DownloadsProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DownloadsProvider.swift; sourceTree = "<group>"; };
+		6B46511C4285455E93EA8365 /* LaunchAtLoginService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLoginService.swift; sourceTree = "<group>"; };
+		6FB846ACCDC349F8B5C34B23 /* SPKIHash.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SPKIHash.swift; sourceTree = "<group>"; };
+		7ACE569F68D141BA8EB53169 /* HotkeyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotkeyManager.swift; sourceTree = "<group>"; };
+		84817333C5AA4041A718FF8D /* FolderWatcher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FolderWatcher.swift; sourceTree = "<group>"; };
+		9146AB480E264972BE0CA63C /* PinningDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PinningDelegate.swift; sourceTree = "<group>"; };
+		966CCC65CB4A4D52A1D3A062 /* CrashReportingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CrashReportingService.swift; sourceTree = "<group>"; };
+		96FFBAF643664F5CA13A3646 /* AccessibilityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessibilityService.swift; sourceTree = "<group>"; };
+		9C0FA957C7E3414F8499F23F /* StatusBarManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatusBarManager.swift; sourceTree = "<group>"; };
+		BC88F6EF278A49858C33A453 /* RulesEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RulesEngine.swift; sourceTree = "<group>"; };
+		C0DE0001C0DE0001C0DE0001 /* QuickFolder/Services/ConfigExport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/Services/ConfigExport.swift; sourceTree = SOURCE_ROOT; };
+		C0DE0002C0DE0002C0DE0002 /* QuickFolder/Services/BookmarkRebinder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/Services/BookmarkRebinder.swift; sourceTree = SOURCE_ROOT; };
+		C0DE0003C0DE0003C0DE0003 /* QuickFolder/UI/Toast/InfoHUD.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/UI/Toast/InfoHUD.swift; sourceTree = SOURCE_ROOT; };
+		C0DE0004C0DE0004C0DE0004 /* QuickFolder/Services/SyncLite.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/Services/SyncLite.swift; sourceTree = SOURCE_ROOT; };
+		C0DE0005C0DE0005C0DE0005 /* QuickFolder/Services/FeatureFlags.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/Services/FeatureFlags.swift; sourceTree = SOURCE_ROOT; };
+		C0DE0006C0DE0006C0DE0006 /* QuickFolder/Services/SyncLiteToaster.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/Services/SyncLiteToaster.swift; sourceTree = SOURCE_ROOT; };
+		C0DE0007C0DE0007C0DE0007 /* QuickFolder/UI/Preferences/SyncLiteStatusView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/UI/Preferences/SyncLiteStatusView.swift; sourceTree = SOURCE_ROOT; };
+		D8D823ABB4E741F4A72F789C /* BookmarkHealthMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BookmarkHealthMonitor.swift; sourceTree = "<group>"; };
+		DFF3B57A15D04FFB9E7E821A /* QuickFolder/UI/GroupSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/UI/GroupSelectorView.swift; sourceTree = "<group>"; };
+		E04255141AAD4A6FB75932DB /* FileMoveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileMoveService.swift; sourceTree = "<group>"; };
+		E39EAE88167643B2900C6216 /* WatchFoldersManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchFoldersManager.swift; sourceTree = "<group>"; };
+		EBA93150E22447DD98EAFBBB /* QuickFolder/UI/RulesPreferencesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/UI/RulesPreferencesView.swift; sourceTree = "<group>"; };
+		B0Z10002B0Z10002B0Z10002 /* QuickFolder/UI/Rebind/ReviewMatchesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuickFolder/UI/Rebind/ReviewMatchesSheet.swift"; sourceTree = SOURCE_ROOT; };
+		B0Z10004B0Z10004B0Z10004 /* QuickFolder/UI/Rebind/ReviewSheetPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuickFolder/UI/Rebind/ReviewSheetPresenter.swift"; sourceTree = SOURCE_ROOT; };
+		B0Z10006B0Z10006B0Z10006 /* QuickFolder/Services/ZSRP/ZSRPLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuickFolder/Services/ZSRP/ZSRPLogger.swift"; sourceTree = SOURCE_ROOT; };
+		B0Z10002B0Z10002B0Z10002 /* QuickFolder/UI/Rebind/ReviewMatchesSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuickFolder/UI/Rebind/ReviewMatchesSheet.swift"; sourceTree = SOURCE_ROOT; };
+		B0Z10004B0Z10004B0Z10004 /* QuickFolder/UI/Rebind/ReviewSheetPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuickFolder/UI/Rebind/ReviewSheetPresenter.swift"; sourceTree = SOURCE_ROOT; };
+		B0Z10006B0Z10006B0Z10006 /* QuickFolder/Services/ZSRP/ZSRPLogger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuickFolder/Services/ZSRP/ZSRPLogger.swift"; sourceTree = SOURCE_ROOT; };
+		B0Z10008B0Z10008B0Z10008 /* QuickFolder/Services/PinHealthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "QuickFolder/Services/PinHealthService.swift"; sourceTree = SOURCE_ROOT; };
+		B0Z1HAPTICSFR /* QuickFolder/Services/HapticsService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/Services/HapticsService.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A000000294A0000000000000 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1A000020294A0000000000000 = {
+			isa = PBXGroup;
+			children = (
+				1A000021294A0000000000000 /* QuickFolder */,
+				1A000022294A0000000000000 /* Products */,
+				CD5C57242E4AA5E100949BB3 /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+		1A000021294A0000000000000 /* QuickFolder */ = {
+			isa = PBXGroup;
+			children = (
+				1A000002294A0000000000001 /* QuickFolderApp.swift */,
+				1A000004294A0000000000001 /* AppWindow.swift */,
+				1A000006294A0000000000001 /* ContentView.swift */,
+				1A000008294A0000000000001 /* ItemGridView.swift */,
+				1A000023294A0000000000000 /* Models */,
+				1A000024294A0000000000000 /* Services */,
+				1A000025294A0000000000000 /* UI */,
+				1A00001C294A0000000000001 /* Assets.xcassets */,
+				1A00001D294A0000000000001 /* QuickFolder.entitlements */,
+				1A00001E294A0000000000001 /* Info.plist */,
+			);
+			path = QuickFolder;
+			sourceTree = "<group>";
+		};
+		1A000022294A0000000000000 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				1A000001294A0000000000000 /* QuickFolder.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		1A000023294A0000000000000 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				1A00000A294A0000000000001 /* QuickItem.swift */,
+				1A00000C294A0000000000001 /* AppConfig.swift */,
+				1A200000294A0000000000001 /* Group.swift */,
+				1A200001294A0000000000001 /* WatchedFolder.swift */,
+				1A200002294A0000000000001 /* AutoRule.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		1A000024294A0000000000000 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				1A00000E294A0000000000001 /* BookmarkStore.swift */,
+				1A000010294A0000000000001 /* Persistence.swift */,
+				1A000012294A0000000000001 /* QuickLookService.swift */,
+				1A000014294A0000000000001 /* EdgeSnapper.swift */,
+				1A000020294A0000000000001 /* LicenseManager.swift */,
+				1A000022294A0000000000001 /* LemonSqueezyService.swift */,
+				1A10000694A0000000000001 /* SecurityScope.swift */,
+				1A000026294A0000000000001 /* UpdateManager.swift */,
+				1A10000394A0000000000001 /* Logging */,
+				27243597611D4959BEA4160E /* Crypto */,
+				D54FE7A5C95940ADA92366A5 /* Networking */,
+				E04255141AAD4A6FB75932DB /* FileMoveService.swift */,
+				089FFA8D71114CA5939BFDDD /* FileChangeMonitor.swift */,
+				E39EAE88167643B2900C6216 /* WatchFoldersManager.swift */,
+				BC88F6EF278A49858C33A453 /* RulesEngine.swift */,
+				D8D823ABB4E741F4A72F789C /* BookmarkHealthMonitor.swift */,
+				7ACE569F68D141BA8EB53169 /* HotkeyManager.swift */,
+				448CF08A213B4CD494073129 /* FolderCustomizationService.swift */,
+				966CCC65CB4A4D52A1D3A062 /* CrashReportingService.swift */,
+				9C0FA957C7E3414F8499F23F /* StatusBarManager.swift */,
+				00E022465E3842B291D690A9 /* ConfigurationManager.swift */,
+				9146AB480E264972BE0CA63C /* PinningDelegate.swift */,
+				1792B5F45F664D17A9F4D94B /* ThumbnailCache.swift */,
+				84817333C5AA4041A718FF8D /* FolderWatcher.swift */,
+				96FFBAF643664F5CA13A3646 /* AccessibilityService.swift */,
+				6B46511C4285455E93EA8365 /* LaunchAtLoginService.swift */,
+				5F5673BF3FB6442ABF3BD67E /* DownloadsProvider.swift */,
+				C0DE0001C0DE0001C0DE0001 /* QuickFolder/Services/ConfigExport.swift */,
+				C0DE0002C0DE0002C0DE0002 /* QuickFolder/Services/BookmarkRebinder.swift */,
+				C0DE0004C0DE0004C0DE0004 /* QuickFolder/Services/SyncLite.swift */,
+				C0DE0005C0DE0005C0DE0005 /* QuickFolder/Services/FeatureFlags.swift */,
+				C0DE0006C0DE0006C0DE0006 /* QuickFolder/Services/SyncLiteToaster.swift */,
+				CB0RZSRP0001 /* ZSRP */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+
+		CB0RZSRP0001 /* ZSRP */ = {
+			isa = PBXGroup;
+			children = (
+				CB0RZSRP1001 /* MiniCBOR.swift */,
+				CB0RZSRP1002 /* ZSRPCodec.swift */,
+				CB0RZSRP1003 /* RebindCoordinator.swift */,
+				CB0RZSRP1004 /* DirSignatureService.swift */,
+				CB0RZSRP1005 /* RebindScorer.swift */,
+				CB0RZSRP1006 /* ZSRPMetrics.swift */,
+			);
+			path = ZSRP;
+			sourceTree = "<group>";
+		};
+
+		CB0RZSRP1001 /* MiniCBOR.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/Services/ZSRP/MiniCBOR.swift; sourceTree = SOURCE_ROOT; };
+		CB0RZSRP1002 /* ZSRPCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/Services/ZSRP/ZSRPCodec.swift; sourceTree = SOURCE_ROOT; };
+		CB0RZSRP1003 /* RebindCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/Services/ZSRP/RebindCoordinator.swift; sourceTree = SOURCE_ROOT; };
+		CB0RZSRP1004 /* DirSignatureService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/Services/ZSRP/DirSignatureService.swift; sourceTree = SOURCE_ROOT; };
+		CB0RZSRP1005 /* RebindScorer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/Services/ZSRP/RebindScorer.swift; sourceTree = SOURCE_ROOT; };
+		CB0RZSRP1006 /* ZSRPMetrics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickFolder/Services/ZSRP/ZSRPMetrics.swift; sourceTree = SOURCE_ROOT; };
+		1A000025294A0000000000000 /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				1A000016294A0000000000001 /* Theme.swift */,
+				1A000018294A0000000000001 /* OnboardingView.swift */,
+				1A00001A294A0000000000001 /* PreferencesView.swift */,
+				1A000024294A0000000000001 /* LicenseView.swift */,
+				13DFE06A39A64DB3A616BEF0 /* StartSectionView.swift */,
+				C0DE0007C0DE0007C0DE0007 /* QuickFolder/UI/Preferences/SyncLiteStatusView.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		1A10000394A0000000000001 /* Logging */ = {
+			isa = PBXGroup;
+			children = (
+				1A10000294A0000000000001 /* AppLog.swift */,
+			);
+			path = Logging;
+			sourceTree = "<group>";
+		};
+		27243597611D4959BEA4160E /* Crypto */ = {
+			isa = PBXGroup;
+			children = (
+				57D0D32C50BB45D0B085779F /* KeychainKeyStore.swift */,
+				20AAF6ED0BDF469A9517E68B /* EntitlementCrypto.swift */,
+			);
+			path = Crypto;
+			sourceTree = "<group>";
+		};
+		CD5C57242E4AA5E100949BB3 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				49C6073EB85B4C97A1E26ED4 /* QuickFolder/UI/WatchPreferencesView.swift */,
+				EBA93150E22447DD98EAFBBB /* QuickFolder/UI/RulesPreferencesView.swift */,
+				DFF3B57A15D04FFB9E7E821A /* QuickFolder/UI/GroupSelectorView.swift */,
+				C0DE0003C0DE0003C0DE0003 /* QuickFolder/UI/Toast/InfoHUD.swift */,
+				B0B10009B0B10009B0B10009 /* QuickFolder/UI/Components/InlineProUpsell.swift */,
+				C0DE1111C0DE1111C0DE1112 /* QuickFolder/UI/SmartPinSuggestionsView.swift */,
+				C0DE2222C0DE2222C0DE2223 /* QuickFolder/UI/FirstRunChecklistBanner.swift */,
+				C0DE3333C0DE3333C0DE3333 /* QuickFolder/UI/CommandPalette/CommandPaletteController.swift */,
+				C0DE3334C0DE3334C0DE3334 /* QuickFolder/UI/CommandPalette/CommandPaletteView.swift */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		D54FE7A5C95940ADA92366A5 /* Networking */ = {
+			isa = PBXGroup;
+			children = (
+				6FB846ACCDC349F8B5C34B23 /* SPKIHash.swift */,
+				1FF96F1DF67C4B189AABDE1E /* PinsConfig.swift */,
+			);
+			path = Networking;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1A000000294A0000000000001 /* QuickFolder */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1A000026294A0000000000000 /* Build configuration list for PBXNativeTarget "QuickFolder" */;
+			buildPhases = (
+				1A000027294A0000000000000 /* Sources */,
+				1A000000294A0000000000000 /* Frameworks */,
+				1A000028294A0000000000000 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = QuickFolder;
+			productName = QuickFolder;
+			productReference = 1A000001294A0000000000000 /* QuickFolder.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1A000029294A0000000000000 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					1A000000294A0000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 1A00002A294A0000000000000 /* Build configuration list for PBXProject "QuickFolder" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 1A000020294A0000000000000;
+			productRefGroup = 1A000022294A0000000000000 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1A000000294A0000000000001 /* QuickFolder */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A000028294A0000000000000 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A00001B294A0000000000001 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1A000027294A0000000000000 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A000001294A0000000000001 /* QuickFolderApp.swift in Sources */,
+				1A000003294A0000000000001 /* AppWindow.swift in Sources */,
+				1A000005294A0000000000001 /* ContentView.swift in Sources */,
+				1A000007294A0000000000001 /* ItemGridView.swift in Sources */,
+				1A000009294A0000000000001 /* QuickItem.swift in Sources */,
+				1A00000B294A0000000000001 /* AppConfig.swift in Sources */,
+				1A200003294A0000000000001 /* Group.swift in Sources */,
+				1A200004294A0000000000001 /* WatchedFolder.swift in Sources */,
+				1A200005294A0000000000001 /* AutoRule.swift in Sources */,
+				1A00000D294A0000000000001 /* BookmarkStore.swift in Sources */,
+				1A00000F294A0000000000001 /* Persistence.swift in Sources */,
+				1A000011294A0000000000001 /* QuickLookService.swift in Sources */,
+				1A000013294A0000000000001 /* EdgeSnapper.swift in Sources */,
+				1A000015294A0000000000001 /* Theme.swift in Sources */,
+				1A000017294A0000000000001 /* OnboardingView.swift in Sources */,
+				1A000019294A0000000000001 /* PreferencesView.swift in Sources */,
+				1A00001F294A0000000000001 /* LicenseManager.swift in Sources */,
+				1A000021294A0000000000001 /* LemonSqueezyService.swift in Sources */,
+				1A000023294A0000000000001 /* LicenseView.swift in Sources */,
+				1A000025294A0000000000001 /* UpdateManager.swift in Sources */,
+				1A10000494A0000000000001 /* AppLog.swift in Sources */,
+				1A10000794A0000000000001 /* SecurityScope.swift in Sources */,
+				B26172B3B41B449CB0917467 /* FileMoveService.swift in Sources */,
+				B3844CD7B3A84EDFB5F0DA73 /* FileChangeMonitor.swift in Sources */,
+				D5045AD0A295408E945983D2 /* WatchFoldersManager.swift in Sources */,
+				49B1A6350D86450CB1B8C97E /* RulesEngine.swift in Sources */,
+				1C43AD437D2E450D89B7B3CE /* BookmarkHealthMonitor.swift in Sources */,
+				A6754676507241A1B9AFB6B7 /* HotkeyManager.swift in Sources */,
+				A794D7DB5EAD4AB0B0F50FEC /* FolderCustomizationService.swift in Sources */,
+				B33D6F28F4B849A9AFF16604 /* CrashReportingService.swift in Sources */,
+				1A1AE4D346224E55AB1A2F8D /* StatusBarManager.swift in Sources */,
+				506E3A5B32144BA9B5B11B5B /* ConfigurationManager.swift in Sources */,
+				E75F1DD391C846B389418C26 /* PinningDelegate.swift in Sources */,
+				94BE008D346D4A6E95FB0540 /* ThumbnailCache.swift in Sources */,
+				096F7B9A1D5348E594F4F305 /* FolderWatcher.swift in Sources */,
+				4410A96972A74CD3B2A3C6FE /* AccessibilityService.swift in Sources */,
+				F7865F50FE424120BC4CA272 /* KeychainKeyStore.swift in Sources */,
+				0F73BA4CF34D45A1A679D136 /* EntitlementCrypto.swift in Sources */,
+				D3728B083B3643F3B1EE4737 /* SPKIHash.swift in Sources */,
+				9772C747257044CBA9C67654 /* PinsConfig.swift in Sources */,
+				73218F5EB94B463983A4827D /* QuickFolder/UI/WatchPreferencesView.swift in Sources */,
+				E55F1DD391C846B389418C26 /* QuickFolder/UI/RulesPreferencesView.swift in Sources */,
+				89E5D7E4B23445CCAF5164A8 /* QuickFolder/UI/GroupSelectorView.swift in Sources */,
+				8A0F69D3D6FB43DBA277A5FB /* StartSectionView.swift in Sources */,
+				B0B10008B0B10008B0B10008 /* QuickFolder/UI/Components/InlineProUpsell.swift in Sources */,
+				C0DE1111C0DE1111C0DE1111 /* QuickFolder/UI/SmartPinSuggestionsView.swift in Sources */,
+				C0DE2222C0DE2222C0DE2222 /* QuickFolder/UI/FirstRunChecklistBanner.swift in Sources */,
+				C0DE3333C0DE3333C0DE3335 /* QuickFolder/UI/CommandPalette/CommandPaletteController.swift in Sources */,
+				C0DE3334C0DE3334C0DE3336 /* QuickFolder/UI/CommandPalette/CommandPaletteView.swift in Sources */,
+				C0DE4444C0DE4444C0DE4444 /* QuickFolder/UI/Licensing/UpgradeModalView.swift in Sources */,
+				60CC401FAC714DD78410EAEC /* LaunchAtLoginService.swift in Sources */,
+				682023EE7314426BAD45BEC6 /* DownloadsProvider.swift in Sources */,
+				B0B10001B0B10001B0B10001 /* QuickFolder/Services/ConfigExport.swift in Sources */,
+				B0B10002B0B10002B0B10002 /* QuickFolder/Services/BookmarkRebinder.swift in Sources */,
+				B0B10003B0B10003B0B10003 /* QuickFolder/UI/Toast/InfoHUD.swift in Sources */,
+				B0B10004B0B10004B0B10004 /* QuickFolder/Services/SyncLite.swift in Sources */,
+				B0B10005B0B10005B0B10005 /* QuickFolder/Services/FeatureFlags.swift in Sources */,
+				B0B10006B0B10006B0B10006 /* QuickFolder/Services/SyncLiteToaster.swift in Sources */,
+				B0B10007B0B10007B0B10007 /* QuickFolder/UI/Preferences/SyncLiteStatusView.swift in Sources */,
+				CB0RZSRP2001 /* MiniCBOR.swift in Sources */,
+				CB0RZSRP2002 /* ZSRPCodec.swift in Sources */,
+				CB0RZSRP2003 /* RebindCoordinator.swift in Sources */,
+				CB0RZSRP2004 /* DirSignatureService.swift in Sources */,
+				CB0RZSRP2005 /* RebindScorer.swift in Sources */,
+				CB0RZSRP2006 /* ZSRPMetrics.swift in Sources */,
+				B0Z10001B0Z10001B0Z10001 /* QuickFolder/UI/Rebind/ReviewMatchesSheet.swift in Sources */,
+				B0Z10003B0Z10003B0Z10003 /* QuickFolder/UI/Rebind/ReviewSheetPresenter.swift in Sources */,
+				B0Z10005B0Z10005B0Z10005 /* QuickFolder/Services/ZSRP/ZSRPLogger.swift in Sources */,
+				B0Z10007B0Z10007B0Z10007 /* QuickFolder/Services/PinHealthService.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		CB0RZSRP2001 /* MiniCBOR.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB0RZSRP1001 /* MiniCBOR.swift */; };
+		CB0RZSRP2002 /* ZSRPCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB0RZSRP1002 /* ZSRPCodec.swift */; };
+		CB0RZSRP2003 /* RebindCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB0RZSRP1003 /* RebindCoordinator.swift */; };
+		CB0RZSRP2004 /* DirSignatureService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB0RZSRP1004 /* DirSignatureService.swift */; };
+		CB0RZSRP2005 /* RebindScorer.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB0RZSRP1005 /* RebindScorer.swift */; };
+		CB0RZSRP2006 /* ZSRPMetrics.swift in Sources */ = {isa = PBXBuildFile; fileRef = CB0RZSRP1006 /* ZSRPMetrics.swift */; };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1A00002B294A0000000000000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		1A00002C294A0000000000000 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		1A00002D294A0000000000000 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = QuickFolder/QuickFolder.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 24QAV9X25Y;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QuickFolder/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grm.quickfolder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		1A00002E294A0000000000000 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = QuickFolder/QuickFolder.entitlements;
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = 24QAV9X25Y;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = QuickFolder/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.grm.quickfolder;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1A000026294A0000000000000 /* Build configuration list for PBXNativeTarget "QuickFolder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A00002D294A0000000000000 /* Debug */,
+				1A00002E294A0000000000000 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		1A00002A294A0000000000000 /* Build configuration list for PBXProject "QuickFolder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1A00002B294A0000000000000 /* Debug */,
+				1A00002C294A0000000000000 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 1A000029294A0000000000000 /* Project object */;
+}

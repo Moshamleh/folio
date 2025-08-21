@@ -1,0 +1,15 @@
+# This is a placeholder for the DMG background image
+# In a real implementation, this would be a PNG file (600x400px recommended)
+# 
+# The image should include:
+# - QuickFolder branding/logo
+# - Visual guides for drag-and-drop
+# - Clean, professional design matching the app theme
+# 
+# For now, create_dmg will use a default background if this file doesn't exist
+# 
+# To create a proper background:
+# 1. Design a 600x400px image in your preferred graphics tool
+# 2. Include subtle guides showing where to drag the app
+# 3. Use QuickFolder's color scheme and branding
+# 4. Save as DMGBackground.png in this Assets/ directory

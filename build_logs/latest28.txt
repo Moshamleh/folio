@@ -1,0 +1,3 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project "/Users/mo/quick folder/QuickFolder.xcodeproj" -target QuickFolder -configuration Debug build
+

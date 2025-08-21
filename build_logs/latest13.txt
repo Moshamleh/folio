@@ -1,0 +1,252 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project "/Users/mo/quick folder/QuickFolder.xcodeproj" -target QuickFolder -configuration Debug build
+
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'QuickFolder' in project 'QuickFolder' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk /var/folders/jm/vpbn_z0532l3b55dbj6vfzp80000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/macosx15.5-24F74-8254517eb8b97d462ccbc072ba9094c9.sdkstatcache
+    cd /Users/mo/quick\ folder/QuickFolder.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -o /var/folders/jm/vpbn_z0532l3b55dbj6vfzp80000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/macosx15.5-24F74-8254517eb8b97d462ccbc072ba9094c9.sdkstatcache
+
+warning: ONLY_ACTIVE_ARCH=YES requested with multiple ARCHS and no active architecture could be computed; building for all applicable architectures (in target 'QuickFolder' from project 'QuickFolder')
+SwiftDriver QuickFolder normal arm64 com.apple.xcode.tools.swift.compiler (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QuickFolder -Onone -enforce-exclusivity\=checked @/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target arm64-apple-macos13.0 -g -Xfrontend -serialize-debugging-options -enable-testing -swift-version 5 -I /Users/mo/quick\ folder/build/Debug -F /Users/mo/quick\ folder/build/Debug -emit-localized-strings -emit-localized-strings-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64 -c -j14 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /var/folders/jm/vpbn_z0532l3b55dbj6vfzp80000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/macosx15.5-24F74-8254517eb8b97d462ccbc072ba9094c9.sdkstatcache -output-file-map /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/jm/vpbn_z0532l3b55dbj6vfzp80000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder_const_extract_protocols.json -Xcc -iquote -Xcc /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-generated-files.hmap -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-own-target-headers.hmap -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-all-target-headers.hmap -Xcc -iquote -Xcc /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-project-headers.hmap -Xcc -I/Users/mo/quick\ folder/build/Debug/include -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources-normal/arm64 -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources/arm64 -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder-Swift.h -working-directory /Users/mo/quick\ folder -experimental-emit-module-separately -disable-cmo
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ QuickFolder (in target 'QuickFolder' from project 'QuickFolder')
+
+EmitSwiftModule normal arm64 (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    
+
+SwiftCompile normal arm64 Compiling\ PreferencesView.swift /Users/mo/quick\ folder/QuickFolder/UI/PreferencesView.swift (in target 'QuickFolder' from project 'QuickFolder')
+SwiftCompile normal arm64 /Users/mo/quick\ folder/QuickFolder/UI/PreferencesView.swift (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    
+
+SwiftCompile normal arm64 Compiling\ ItemGridView.swift /Users/mo/quick\ folder/QuickFolder/ItemGridView.swift (in target 'QuickFolder' from project 'QuickFolder')
+SwiftCompile normal arm64 /Users/mo/quick\ folder/QuickFolder/ItemGridView.swift (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    
+/Users/mo/quick folder/QuickFolder/ItemGridView.swift:664:35: warning: assuming you mean 'Optional<RebindDecision>.none'; did you mean 'RebindDecision.none' instead?
+                            case .none:
+                                  ^
+/Users/mo/quick folder/QuickFolder/ItemGridView.swift:664:35: note: use 'nil' to silence this warning
+                            case .none:
+                                 ~^~~~
+                                 nil
+/Users/mo/quick folder/QuickFolder/ItemGridView.swift:664:35: note: use 'none?' instead
+                            case .none:
+                                  ^~~~
+                                  none?
+/Users/mo/quick folder/QuickFolder/ItemGridView.swift:664:35: note: use 'nil' to silence this warning
+                            case .none:
+                                 ~^~~~
+                                 nil
+/Users/mo/quick folder/QuickFolder/ItemGridView.swift:664:35: note: use 'none?' instead
+                            case .none:
+                                  ^~~~
+                                  none?
+
+SwiftCompile normal arm64 Compiling\ SyncLite.swift /Users/mo/quick\ folder/QuickFolder/Services/SyncLite.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftCompile normal arm64 /Users/mo/quick\ folder/QuickFolder/Services/SyncLite.swift (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling SyncLite.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftCompile normal arm64 Compiling\ QuickFolderApp.swift /Users/mo/quick\ folder/QuickFolder/QuickFolderApp.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftCompile normal arm64 /Users/mo/quick\ folder/QuickFolder/QuickFolderApp.swift (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    
+
+SwiftCompile normal arm64 Compiling\ SyncLiteStatusView.swift /Users/mo/quick\ folder/QuickFolder/UI/Preferences/SyncLiteStatusView.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftCompile normal arm64 /Users/mo/quick\ folder/QuickFolder/UI/Preferences/SyncLiteStatusView.swift (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    
+
+SwiftDriverJobDiscovery normal arm64 Compiling SyncLiteStatusView.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftDriverJobDiscovery normal arm64 Compiling PreferencesView.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftDriverJobDiscovery normal arm64 Compiling QuickFolderApp.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftDriverJobDiscovery normal arm64 Compiling ItemGridView.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftDriver\ Compilation QuickFolder normal arm64 com.apple.xcode.tools.swift.compiler (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QuickFolder -Onone -enforce-exclusivity\=checked @/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target arm64-apple-macos13.0 -g -Xfrontend -serialize-debugging-options -enable-testing -swift-version 5 -I /Users/mo/quick\ folder/build/Debug -F /Users/mo/quick\ folder/build/Debug -emit-localized-strings -emit-localized-strings-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64 -c -j14 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /var/folders/jm/vpbn_z0532l3b55dbj6vfzp80000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/macosx15.5-24F74-8254517eb8b97d462ccbc072ba9094c9.sdkstatcache -output-file-map /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/jm/vpbn_z0532l3b55dbj6vfzp80000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder_const_extract_protocols.json -Xcc -iquote -Xcc /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-generated-files.hmap -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-own-target-headers.hmap -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-all-target-headers.hmap -Xcc -iquote -Xcc /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-project-headers.hmap -Xcc -I/Users/mo/quick\ folder/build/Debug/include -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources-normal/arm64 -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources/arm64 -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder-Swift.h -working-directory /Users/mo/quick\ folder -experimental-emit-module-separately -disable-cmo
+
+SwiftDriver QuickFolder normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QuickFolder -Onone -enforce-exclusivity\=checked @/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target x86_64-apple-macos13.0 -g -Xfrontend -serialize-debugging-options -enable-testing -swift-version 5 -I /Users/mo/quick\ folder/build/Debug -F /Users/mo/quick\ folder/build/Debug -emit-localized-strings -emit-localized-strings-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64 -c -j14 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /var/folders/jm/vpbn_z0532l3b55dbj6vfzp80000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/macosx15.5-24F74-8254517eb8b97d462ccbc072ba9094c9.sdkstatcache -output-file-map /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/jm/vpbn_z0532l3b55dbj6vfzp80000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder_const_extract_protocols.json -Xcc -iquote -Xcc /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-generated-files.hmap -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-own-target-headers.hmap -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-all-target-headers.hmap -Xcc -iquote -Xcc /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-project-headers.hmap -Xcc -I/Users/mo/quick\ folder/build/Debug/include -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources-normal/x86_64 -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources/x86_64 -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder-Swift.h -working-directory /Users/mo/quick\ folder -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for QuickFolder (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftDriver\ Compilation\ Requirements QuickFolder normal arm64 com.apple.xcode.tools.swift.compiler (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QuickFolder -Onone -enforce-exclusivity\=checked @/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target arm64-apple-macos13.0 -g -Xfrontend -serialize-debugging-options -enable-testing -swift-version 5 -I /Users/mo/quick\ folder/build/Debug -F /Users/mo/quick\ folder/build/Debug -emit-localized-strings -emit-localized-strings-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64 -c -j14 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /var/folders/jm/vpbn_z0532l3b55dbj6vfzp80000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/macosx15.5-24F74-8254517eb8b97d462ccbc072ba9094c9.sdkstatcache -output-file-map /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/jm/vpbn_z0532l3b55dbj6vfzp80000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder_const_extract_protocols.json -Xcc -iquote -Xcc /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-generated-files.hmap -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-own-target-headers.hmap -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-all-target-headers.hmap -Xcc -iquote -Xcc /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-project-headers.hmap -Xcc -I/Users/mo/quick\ folder/build/Debug/include -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources-normal/arm64 -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources/arm64 -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder-Swift.h -working-directory /Users/mo/quick\ folder -experimental-emit-module-separately -disable-cmo
+
+Copy /Users/mo/quick\ folder/build/Debug/QuickFolder.swiftmodule/arm64-apple-macos.swiftmodule /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.swiftmodule (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.swiftmodule /Users/mo/quick\ folder/build/Debug/QuickFolder.swiftmodule/arm64-apple-macos.swiftmodule
+
+Copy /Users/mo/quick\ folder/build/Debug/QuickFolder.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.swiftsourceinfo (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.swiftsourceinfo /Users/mo/quick\ folder/build/Debug/QuickFolder.swiftmodule/Project/arm64-apple-macos.swiftsourceinfo
+
+Copy /Users/mo/quick\ folder/build/Debug/QuickFolder.swiftmodule/arm64-apple-macos.abi.json /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.abi.json (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.abi.json /Users/mo/quick\ folder/build/Debug/QuickFolder.swiftmodule/arm64-apple-macos.abi.json
+
+SwiftCompile normal x86_64 Compiling\ ItemGridView.swift /Users/mo/quick\ folder/QuickFolder/ItemGridView.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftCompile normal x86_64 /Users/mo/quick\ folder/QuickFolder/ItemGridView.swift (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    
+/Users/mo/quick folder/QuickFolder/ItemGridView.swift:664:35: warning: assuming you mean 'Optional<RebindDecision>.none'; did you mean 'RebindDecision.none' instead?
+                            case .none:
+                                  ^
+/Users/mo/quick folder/QuickFolder/ItemGridView.swift:664:35: note: use 'nil' to silence this warning
+                            case .none:
+                                 ~^~~~
+                                 nil
+/Users/mo/quick folder/QuickFolder/ItemGridView.swift:664:35: note: use 'none?' instead
+                            case .none:
+                                  ^~~~
+                                  none?
+/Users/mo/quick folder/QuickFolder/ItemGridView.swift:664:35: note: use 'nil' to silence this warning
+                            case .none:
+                                 ~^~~~
+                                 nil
+/Users/mo/quick folder/QuickFolder/ItemGridView.swift:664:35: note: use 'none?' instead
+                            case .none:
+                                  ^~~~
+                                  none?
+
+SwiftEmitModule normal x86_64 Emitting\ module\ for\ QuickFolder (in target 'QuickFolder' from project 'QuickFolder')
+
+EmitSwiftModule normal x86_64 (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    
+
+SwiftCompile normal x86_64 Compiling\ SyncLite.swift /Users/mo/quick\ folder/QuickFolder/Services/SyncLite.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftCompile normal x86_64 /Users/mo/quick\ folder/QuickFolder/Services/SyncLite.swift (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    
+
+SwiftCompile normal x86_64 Compiling\ PreferencesView.swift /Users/mo/quick\ folder/QuickFolder/UI/PreferencesView.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftCompile normal x86_64 /Users/mo/quick\ folder/QuickFolder/UI/PreferencesView.swift (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    
+
+SwiftDriverJobDiscovery normal x86_64 Emitting module for QuickFolder (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftDriver\ Compilation\ Requirements QuickFolder normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QuickFolder -Onone -enforce-exclusivity\=checked @/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target x86_64-apple-macos13.0 -g -Xfrontend -serialize-debugging-options -enable-testing -swift-version 5 -I /Users/mo/quick\ folder/build/Debug -F /Users/mo/quick\ folder/build/Debug -emit-localized-strings -emit-localized-strings-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64 -c -j14 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /var/folders/jm/vpbn_z0532l3b55dbj6vfzp80000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/macosx15.5-24F74-8254517eb8b97d462ccbc072ba9094c9.sdkstatcache -output-file-map /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/jm/vpbn_z0532l3b55dbj6vfzp80000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder_const_extract_protocols.json -Xcc -iquote -Xcc /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-generated-files.hmap -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-own-target-headers.hmap -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-all-target-headers.hmap -Xcc -iquote -Xcc /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-project-headers.hmap -Xcc -I/Users/mo/quick\ folder/build/Debug/include -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources-normal/x86_64 -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources/x86_64 -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder-Swift.h -working-directory /Users/mo/quick\ folder -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/Binary/QuickFolder normal arm64 (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-macos13.0 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -O0 -L/Users/mo/quick\ folder/build/EagerLinkingTBDs/Debug -L/Users/mo/quick\ folder/build/Debug -F/Users/mo/quick\ folder/build/EagerLinkingTBDs/Debug -F/Users/mo/quick\ folder/build/Debug -filelist /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.LinkFileList -Xlinker -rpath -Xlinker @executable_path/../Frameworks -Xlinker -object_path_lto -Xlinker /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -dependency_info -Xlinker /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.swiftmodule -Xlinker -no_adhoc_codesign -o /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/Binary/QuickFolder
+
+Copy /Users/mo/quick\ folder/build/Debug/QuickFolder.swiftmodule/x86_64-apple-macos.abi.json /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.abi.json (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.abi.json /Users/mo/quick\ folder/build/Debug/QuickFolder.swiftmodule/x86_64-apple-macos.abi.json
+
+Copy /Users/mo/quick\ folder/build/Debug/QuickFolder.swiftmodule/x86_64-apple-macos.swiftmodule /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.swiftmodule (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.swiftmodule /Users/mo/quick\ folder/build/Debug/QuickFolder.swiftmodule/x86_64-apple-macos.swiftmodule
+
+Copy /Users/mo/quick\ folder/build/Debug/QuickFolder.swiftmodule/Project/x86_64-apple-macos.swiftsourceinfo /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.swiftsourceinfo (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.swiftsourceinfo /Users/mo/quick\ folder/build/Debug/QuickFolder.swiftmodule/Project/x86_64-apple-macos.swiftsourceinfo
+
+SwiftDriverJobDiscovery normal x86_64 Compiling SyncLite.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftCompile normal x86_64 Compiling\ QuickFolderApp.swift /Users/mo/quick\ folder/QuickFolder/QuickFolderApp.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftCompile normal x86_64 /Users/mo/quick\ folder/QuickFolder/QuickFolderApp.swift (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    
+
+SwiftCompile normal x86_64 Compiling\ SyncLiteStatusView.swift /Users/mo/quick\ folder/QuickFolder/UI/Preferences/SyncLiteStatusView.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftCompile normal x86_64 /Users/mo/quick\ folder/QuickFolder/UI/Preferences/SyncLiteStatusView.swift (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    
+
+SwiftDriverJobDiscovery normal x86_64 Compiling SyncLiteStatusView.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling QuickFolderApp.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling PreferencesView.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftDriverJobDiscovery normal x86_64 Compiling ItemGridView.swift (in target 'QuickFolder' from project 'QuickFolder')
+
+SwiftDriver\ Compilation QuickFolder normal x86_64 com.apple.xcode.tools.swift.compiler (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name QuickFolder -Onone -enforce-exclusivity\=checked @/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -target x86_64-apple-macos13.0 -g -Xfrontend -serialize-debugging-options -enable-testing -swift-version 5 -I /Users/mo/quick\ folder/build/Debug -F /Users/mo/quick\ folder/build/Debug -emit-localized-strings -emit-localized-strings-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64 -c -j14 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /var/folders/jm/vpbn_z0532l3b55dbj6vfzp80000gn/C/com.apple.DeveloperTools/16.4-16F6/Xcode/SDKStatCaches.noindex/macosx15.5-24F74-8254517eb8b97d462ccbc072ba9094c9.sdkstatcache -output-file-map /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.swiftmodule -validate-clang-modules-once -clang-build-session-file /var/folders/jm/vpbn_z0532l3b55dbj6vfzp80000gn/C/org.llvm.clang/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder_const_extract_protocols.json -Xcc -iquote -Xcc /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-generated-files.hmap -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-own-target-headers.hmap -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-all-target-headers.hmap -Xcc -iquote -Xcc /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder-project-headers.hmap -Xcc -I/Users/mo/quick\ folder/build/Debug/include -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources-normal/x86_64 -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources/x86_64 -Xcc -I/Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder-Swift.h -working-directory /Users/mo/quick\ folder -experimental-emit-module-separately -disable-cmo
+
+Ld /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/Binary/QuickFolder normal x86_64 (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target x86_64-apple-macos13.0 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk -O0 -L/Users/mo/quick\ folder/build/EagerLinkingTBDs/Debug -L/Users/mo/quick\ folder/build/Debug -F/Users/mo/quick\ folder/build/EagerLinkingTBDs/Debug -F/Users/mo/quick\ folder/build/Debug -filelist /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.LinkFileList -Xlinker -rpath -Xlinker @executable_path/../Frameworks -Xlinker -object_path_lto -Xlinker /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -dependency_info -Xlinker /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/macosx -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.swiftmodule -Xlinker -no_adhoc_codesign -o /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/Binary/QuickFolder
+
+CreateUniversalBinary /Users/mo/quick\ folder/build/Debug/QuickFolder.app/Contents/MacOS/QuickFolder normal arm64\ x86_64 (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/lipo -create /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/Binary/QuickFolder /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/Binary/QuickFolder -output /Users/mo/quick\ folder/build/Debug/QuickFolder.app/Contents/MacOS/QuickFolder
+
+CopySwiftLibs /Users/mo/quick\ folder/build/Debug/QuickFolder.app (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-swiftStdLibTool --copy --verbose --sign E63E6B894E9A4EAC2D4D2C39BAFED78448299D5C --scan-executable /Users/mo/quick\ folder/build/Debug/QuickFolder.app/Contents/MacOS/QuickFolder --scan-folder /Users/mo/quick\ folder/build/Debug/QuickFolder.app/Contents/Frameworks --scan-folder /Users/mo/quick\ folder/build/Debug/QuickFolder.app/Contents/PlugIns --scan-folder /Users/mo/quick\ folder/build/Debug/QuickFolder.app/Contents/Library/SystemExtensions --scan-folder /Users/mo/quick\ folder/build/Debug/QuickFolder.app/Contents/Extensions --platform macosx --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/mo/quick\ folder/build/Debug/QuickFolder.app/Contents/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name QuickFolder --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.5.sdk --xcode-version 16F6 --platform-family macOS --deployment-target 13.0 --bundle-identifier com.grm.quickfolder --output /Users/mo/quick\ folder/build/Debug/QuickFolder.app/Contents/Resources --target-triple arm64-apple-macos13.0 --target-triple x86_64-apple-macos13.0 --binary-file /Users/mo/quick\ folder/build/Debug/QuickFolder.app/Contents/MacOS/QuickFolder --dependency-file /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder_dependency_info.dat --dependency-file /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder_dependency_info.dat --stringsdata-file /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --stringsdata-file /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.SwiftFileList --source-file-list /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.SwiftFileList --metadata-file-list /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder.DependencyMetadataFileList --static-metadata-file-list /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder.DependencyStaticMetadataFileList --swift-const-vals-list /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/arm64/QuickFolder.SwiftConstValuesFileList --swift-const-vals-list /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/Objects-normal/x86_64/QuickFolder.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --validate-assistant-intents --no-app-shortcuts-localization
+2025-08-12 15:46:37.062 appintentsmetadataprocessor[28535:1248227] Starting appintentsmetadataprocessor export
+2025-08-12 15:46:37.063 appintentsmetadataprocessor[28535:1248227] warning: Metadata extraction skipped. No AppIntents.framework dependency found.
+
+ProcessInfoPlistFile /Users/mo/quick\ folder/build/Debug/QuickFolder.app/Contents/Info.plist /Users/mo/quick\ folder/QuickFolder/Info.plist (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-infoPlistUtility /Users/mo/quick\ folder/QuickFolder/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/mo/quick\ folder/build/Debug/QuickFolder.app/Contents/PkgInfo -expandbuildsettings -platform macosx -additionalcontentfile /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/assetcatalog_generated_info.plist -o /Users/mo/quick\ folder/build/Debug/QuickFolder.app/Contents/Info.plist
+
+CodeSign /Users/mo/quick\ folder/build/Debug/QuickFolder.app (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    
+    Signing Identity:     "Apple Development: MOHAMMAD ABU SHAMLEH (9832G4CQ2J)"
+    Provisioning Profile: "Mac Team Provisioning Profile: com.grm.quickfolder"
+                          (8ef841a3-074d-4619-970b-a112de43855b)
+    
+    /usr/bin/codesign --force --sign E63E6B894E9A4EAC2D4D2C39BAFED78448299D5C -o runtime --entitlements /Users/mo/quick\ folder/build/QuickFolder.build/Debug/QuickFolder.build/QuickFolder.app.xcent --timestamp\=none --generate-entitlement-der /Users/mo/quick\ folder/build/Debug/QuickFolder.app
+
+Validate /Users/mo/quick\ folder/build/Debug/QuickFolder.app (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    builtin-validationUtility /Users/mo/quick\ folder/build/Debug/QuickFolder.app -no-validate-extension -infoplist-subpath Contents/Info.plist
+
+RegisterWithLaunchServices /Users/mo/quick\ folder/build/Debug/QuickFolder.app (in target 'QuickFolder' from project 'QuickFolder')
+    cd /Users/mo/quick\ folder
+    /System/Library/Frameworks/CoreServices.framework/Versions/Current/Frameworks/LaunchServices.framework/Versions/Current/Support/lsregister -f -R -trusted /Users/mo/quick\ folder/build/Debug/QuickFolder.app
+
+** BUILD SUCCEEDED **
+
